@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worker Profile — Saima Bibi | GharKaam Lahore</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F4C5C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DCF5FF',
+        'on-primary-container': '#001F28',
+        'cta-orange': '#E36414',
+        'cta-orange-hover': '#C85300',
+        'on-cta-orange': '#151D1D',
+        'cta-orange-tint': '#FFEDE6',
+        'surface': '#FFFFFF',
+        'on-surface': '#151D1D',
+        'surface-container-low': '#F6FEFE',
+        'surface-container': '#EAF2F2',
+        'surface-container-high': '#DCE4E4',
+        'on-surface-variant': '#404849',
+        'outline': '#707979',
+        'outline-variant': '#C0C8C8',
+        'verified': '#166534',
+        'on-verified': '#FFFFFF',
+        'verified-container': '#DCFCE7',
+        'on-verified-container': '#14532D',
+        'warning': '#A04100',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Open Sans"', 'sans-serif'],
+        'label': ['"Open Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] bg-surface text-on-surface font-body flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Homepage.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-primary leading-none">GharKaam</span>
+          <span class="font-label text-label-md text-on-surface-variant">Lahore Trusted Help</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Home</a>
+        <a href="../browse-workers/BrowseWorkers.html" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1">Browse Workers</a>
+        <a href="../pricing/Pricing.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Pricing</a>
+        <a href="../for-workers/ForWorkers.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">For Workers</a>
+        <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">About Us</a>
+        <a href="../contact-us/ContactUs.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center rounded-full bg-surface-container p-1 border border-outline-variant" role="group" aria-label="Language toggle">
+          <button type="button" id="lang-en" onclick="setLanguage(&#39;en&#39;)" class="px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-md">EN</button>
+          <button type="button" id="lang-ur" onclick="setLanguage(&#39;ur&#39;)" class="px-3 py-1 rounded-full text-on-surface-variant hover:text-primary font-label text-label-md">اردو</button>
+        </div>
+        <a href="../for-workers/ForWorkers.html" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-cta-orange text-on-cta-orange font-label text-label-lg hover:bg-cta-orange-hover shadow-sm">
+          Register as a Worker
+        </a>
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container text-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface px-4 py-4">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="../home/Homepage.html" class="px-3 py-2 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container">Home</a>
+        <a href="../browse-workers/BrowseWorkers.html" class="px-3 py-2 rounded-md bg-surface-container font-label text-label-lg text-primary">Browse Workers</a>
+        <a href="../pricing/Pricing.html" class="px-3 py-2 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container">Pricing</a>
+        <a href="../for-workers/ForWorkers.html" class="px-3 py-2 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container">For Workers</a>
+        <a href="../about-us/AboutUs.html" class="px-3 py-2 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container">About Us</a>
+        <a href="../contact-us/ContactUs.html" class="px-3 py-2 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 bg-surface-container py-8">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col gap-gutter-lg">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant">
+        <a href="../browse-workers/BrowseWorkers.html" class="hover:text-primary inline-flex items-center gap-1">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Browse Workers</span>
+        </a>
+        <span>/</span>
+        <span class="text-on-surface">Saima Bibi</span>
+      </nav>
+
+      <!-- Main Profile Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left Content -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <!-- Profile Header Card -->
+          <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg md:p-8 shadow-sm flex flex-col sm:flex-row gap-gutter-lg items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbjRyKzbnzMBPfqcIyv1_lzgh_AFZn-XMndeTv546Au72FOQzF29aJFOWsUehUmqneKdW-A06bxus-cX4EYUe3XOAbGprVdRCt6k2rN7eiC9_fLOvdHOWF29hq22uh9Xf6ySr4awS_oLltfq9UmwWoLWGXNEzRO-t7bgzjRoR-oWmWLEM3K3439Cf3HhbQz5ONJKFp5F0CUnG4KXanYAh_7bSwKVdKoVDmteMwAfnhF29mVQrVdQ" alt="Saima Bibi" class="w-28 h-28 rounded-full object-cover border-2 border-primary shrink-0">
+            <div class="flex-1 flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h1 class="font-headline text-headline-lg text-primary" data-design-text-token="headline-lg">Saima Bibi</h1>
+                <span data-component-id="badge-verified" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-verified text-on-verified font-label text-label-md">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+                  <span data-design-text-token="label-md">Verified</span>
+                </span>
+              </div>
+
+              <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Full-Time Maid &amp; Housekeeper • 6 Years Experience</p>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">badge</span>
+                  <span>CNIC Verified</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_police</span>
+                  <span>Police Cleared</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">contacts</span>
+                  <span>2 References Checked</span>
+                </span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-2 text-body-md text-on-surface-variant">
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-cta-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <strong class="text-on-surface">4.9</strong> (38 family reviews)
+                </span>
+                <span class="inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-primary" aria-hidden="true">location_on</span>
+                  <span>DHA Phase 5, Lahore</span>
+                </span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Skills & Details -->
+          <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg md:p-8 shadow-sm grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Skills &amp; Duties</h2>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="px-3 py-1.5 rounded-md bg-surface-container text-on-surface font-label text-label-md">Deep Home Cleaning</span>
+                <span class="px-3 py-1.5 rounded-md bg-surface-container text-on-surface font-label text-label-md">Laundry &amp; Ironing</span>
+                <span class="px-3 py-1.5 rounded-md bg-surface-container text-on-surface font-label text-label-md">Kitchen Hygiene</span>
+                <span class="px-3 py-1.5 rounded-md bg-surface-container text-on-surface font-label text-label-md">Dishwashing</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Languages</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Urdu (Fluent), Punjabi (Native), Basic English</p>
+              <h2 class="font-headline text-headline-sm text-primary pt-2" data-design-text-token="headline-sm">Areas Served in Lahore</h2>
+              <p class="font-body text-body-md text-on-surface-variant">DHA Phases 4, 5 &amp; 6, Cavalry Ground, Gulberg III</p>
+            </div>
+          </section>
+
+          <!-- Customer Reviews -->
+          <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg md:p-8 shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Customer Reviews (38)</h2>
+
+            <article class="pb-4 border-b border-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface">Mrs. Nadia Tariq • DHA Phase 5</span>
+                <span class="font-label text-label-md text-on-surface-variant">5.0 / 5</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">&#34;Saima is punctual, thorough, and very respectful. She has been working with our family for two years without a single complaint.&#34;</p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface">Hamza Sheikh • Cavalry Ground</span>
+                <span class="font-label text-label-md text-on-surface-variant">4.8 / 5</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">&#34;Very reliable for daily cleaning and laundry. Always arrives on time at 9 AM.&#34;</p>
+            </article>
+          </section>
+        </div>
+
+        <!-- Right Booking Card -->
+        <aside class="lg:col-span-4 bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-md flex flex-col gap-gutter-md sticky top-24">
+          <div class="flex flex-col gap-gutter-xs pb-4 border-b border-outline-variant">
+            <span class="font-label text-label-md text-on-surface-variant">Standard Rates</span>
+            <div class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">PKR 28,000 / month</div>
+            <div class="font-body text-body-md text-on-surface-variant tabular-nums">Part-time / Hourly: PKR 650 / hr</div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+            <div class="flex items-center justify-between">
+              <span>Availability</span>
+              <strong class="text-verified">Available Immediately</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>Working Hours</span>
+              <strong class="text-on-surface">9:00 AM – 5:00 PM</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>Guarantee</span>
+              <strong class="text-on-surface">30-Day Free Replacement</strong>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-2">
+            <button type="button" onclick="confirmBooking()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-cta-orange text-on-cta-orange font-label text-label-lg shadow-sm hover:bg-cta-orange-hover">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Book Now</span>
+            </button>
+
+            <a href="../contact-us/ContactUs.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md border border-outline-variant bg-surface text-primary font-label text-label-lg hover:bg-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span>Contact</span>
+            </a>
+          </div>
+
+          <div id="booking-toast" class="hidden rounded-md bg-verified-container text-on-verified-container p-3 font-label text-label-md">
+            Interview &amp; booking request received! Our Lahore coordinator will call you within 30 minutes.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-8 border-b border-on-primary/20">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          <span class="font-headline text-headline-sm">GharKaam</span>
+        </div>
+        <p class="font-body text-body-md text-primary-container">Lahore&#39;s trusted platform connecting families with CNIC and police-verified domestic staff.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md">Platform</h3>
+        <a href="../browse-workers/BrowseWorkers.html" class="font-body text-body-md text-primary-container hover:underline">Browse Workers</a>
+        <a href="../pricing/Pricing.html" class="font-body text-body-md text-primary-container hover:underline">Pricing Plans</a>
+        <a href="../for-workers/ForWorkers.html" class="font-body text-body-md text-primary-container hover:underline">Register as a Worker</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md">Company</h3>
+        <a href="../about-us/AboutUs.html" class="font-body text-body-md text-primary-container hover:underline">About Us &amp; Safety</a>
+        <a href="../contact-us/ContactUs.html" class="font-body text-body-md text-primary-container hover:underline">Contact Us</a>
+        <a href="../worker-profile/WorkerProfile.html" class="font-body text-body-md text-primary-container hover:underline">Sample Worker Profile</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md">Lahore Office</h3>
+        <p class="font-body text-body-md text-primary-container">Suite 14, Main Boulevard, Gulberg III, Lahore</p>
+        <p class="font-mono text-mono-sm text-primary-container">+92 300 4123456</p>
+        <p class="font-body text-body-md text-primary-container">hello@gharkaam.pk</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 md:px-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-label-md text-primary-container">
+      <span>© 2026 GharKaam Lahore. All rights reserved.</span>
+      <span>CNIC &amp; Police Verified Domestic Staffing</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923004123456" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm px-4 py-3 rounded-full bg-verified text-on-verified shadow-lg hover:opacity-95">
+    <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat</span>
+    <span class="font-label text-label-lg hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <script>
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+    function confirmBooking() {
+      document.getElementById('booking-toast').classList.remove('hidden');
+    }
+    function setLanguage(lang) {
+      var enBtn = document.getElementById('lang-en');
+      var urBtn = document.getElementById('lang-ur');
+      if (lang === 'ur') {
+        document.documentElement.setAttribute('dir', 'rtl');
+        urBtn.className = 'px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-md';
+        enBtn.className = 'px-3 py-1 rounded-full text-on-surface-variant hover:text-primary font-label text-label-md';
+      } else {
+        document.documentElement.setAttribute('dir', 'ltr');
+        enBtn.className = 'px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-md';
+        urBtn.className = 'px-3 py-1 rounded-full text-on-surface-variant hover:text-primary font-label text-label-md';
+      }
+    }
+  </script>
+
+
+</body></html>
